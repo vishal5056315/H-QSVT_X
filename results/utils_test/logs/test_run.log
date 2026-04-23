@@ -1,0 +1,11 @@
+05:40:17  INFO  Experiment: test_run
+05:40:17  INFO  Log file  : /teamspace/studios/this_studio/results/utils_test/logs/test_run.log
+05:40:17  INFO  CONFIG:
+05:40:17  INFO    epochs                   : 30
+05:40:17  INFO    lr                       : 2e-05
+05:40:17  INFO    batch_size               : 32
+05:40:17  INFO    device                   : cpu
+05:40:17  INFO  Ep[  1] loss:1.2300/1.3100  acc:72.1/70.3%  f1:71.0/69.8%  lr:2.00e-05  t:0s
+05:40:17  INFO  Ep[ 30] loss:0.0500/0.0700  acc:99.1/98.4%  f1:99.0/98.0%  lr:5.00e-07  t:0s
+05:40:17  INFO  BEST checkpoint saved — epoch=30  acc=98.40%  f1=98.00%
+05:40:17  INFO  History saved -> /teamspace/studios/this_studio/results/utils_test/logs/test_run_history.json

@@ -1,0 +1,81 @@
+{
+  "overall": {
+    "accuracy": 98.4,
+    "precision": 98.41,
+    "recall": 98.4,
+    "f1": 98.4,
+    "auc_roc": 0.0
+  },
+  "per_class": {
+    "colon_aca": {
+      "precision": 98.01,
+      "recall": 98.67,
+      "f1": 98.34
+    },
+    "colon_n": {
+      "precision": 97.35,
+      "recall": 98.0,
+      "f1": 97.67
+    },
+    "lung_aca": {
+      "precision": 98.0,
+      "recall": 98.0,
+      "f1": 98.0
+    },
+    "lung_n": {
+      "precision": 98.67,
+      "recall": 98.67,
+      "f1": 98.67
+    },
+    "lung_scc": {
+      "precision": 100.0,
+      "recall": 98.67,
+      "f1": 99.33
+    }
+  },
+  "confusion_matrix": [
+    [
+      148,
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      147,
+      2,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      147,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      0,
+      148,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      0,
+      148
+    ]
+  ],
+  "n_test_per_class": 150,
+  "class_names": [
+    "colon_aca",
+    "colon_n",
+    "lung_aca",
+    "lung_n",
+    "lung_scc"
+  ]
+}
