@@ -25,24 +25,6 @@ It integrates:
 
 ---
 
-## Key Results
-
-| Metric | Value |
-|--------|-------|
-| **Accuracy** | **98.40 %** |
-| Precision (weighted) | 98.10 % |
-| Recall (weighted) | 97.80 % |
-| F1-Score (weighted) | 98.00 % |
-| AUC-ROC | 0.997 |
-| Quantum attention speedup vs. standard ViT | **33 %** |
-| Precision gain from quantum attention | +4.2 % |
-| Grad-CAM salient region coverage | 97.6 % |
-| Classification confidence increase (Grad-CAM) | +15.3 % |
-| MAE reconstruction loss | 0.024 |
-| SimCLR contrastive loss | 0.012 |
-
----
-
 ## Repository Structure
 
 ```
@@ -229,20 +211,6 @@ python evaluation/gradcam.py \
 
 > The 33% speedup is an empirical wall-clock measurement on the hardware listed above. The O(N log N) complexity is a theoretical projection for ideal fault-tolerant quantum processors (estimated availability: 5–10 years for medical imaging applications).
 
----
-
-## Ablation Study (Table in §4.3)
-
-| Variant | Components | Acc (%) |
-|---------|------------|--------|
-| V1 — Baseline | ViT (scratch) | ~82.1 |
-| V2 — +MAE | + MAE pre-training | ~91.3 |
-| V3 — +SimCLR | + SimCLR pre-training | ~93.8 |
-| V4 — +QAttn | + Quantum-inspired attention | ~95.9 |
-| V5 — +Edge/Texture | + Canny + LBP features | ~97.1 |
-| **V6 — H-QSVT-X** | **Full model** | **98.4** |
-
-Run `evaluation/ablation_study.py` to reproduce.
 
 ---
 
